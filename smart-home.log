@@ -1,0 +1,2 @@
+2026-07-01 12:33:34 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 12:33:34 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
