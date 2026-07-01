@@ -4,6 +4,8 @@ import com.bootcamp.smarthome.device.Device;
 import com.bootcamp.smarthome.exception.DeviceNotFoundException;
 import com.bootcamp.smarthome.exception.DeviceOfflineException;
 import com.bootcamp.smarthome.exception.HomeAutomationException;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 /**
  * Central hub that manages all registered smart devices.
@@ -12,6 +14,8 @@ import com.bootcamp.smarthome.exception.HomeAutomationException;
  * The controller routes commands to devices by their ID.
  */
 public class HomeController {
+
+    private static final Logger logger = LoggerFactory.getLogger(HomeController.class);
 
     public static final int MAX_DEVICES = 8;
 
@@ -75,6 +79,7 @@ public class HomeController {
         String deviceId = CommandParser.extractDeviceId(fullCommand);
         String command  = CommandParser.extractCommand(fullCommand);
 
+        logger.debug("Command received for device '{}': {}", deviceId, fullCommand);
         try {
             Device device = findDevice(deviceId);
 
@@ -83,12 +88,14 @@ public class HomeController {
             }
 
             if (!device.isOnline()) {
+                logger.warn("Device '{}' is offline — command skipped.", deviceId);
                 throw new DeviceOfflineException("Device '" + deviceId + "' is offline.");
             }
 
             device.executeCommand(command);
-            System.out.println("Command executed successfully for " + deviceId);
+            logger.info("Command executed successfully for device '{}'", deviceId);
         } catch (HomeAutomationException e) {
+            logger.error("Exception caught while processing command for device '{}': {}", deviceId, e.getMessage());
             throw new HomeAutomationException(
                     "Command '" + fullCommand + "' failed for device '" + deviceId + "'", e);
         } finally {
