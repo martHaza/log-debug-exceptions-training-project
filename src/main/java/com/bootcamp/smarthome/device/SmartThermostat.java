@@ -43,7 +43,7 @@ public class SmartThermostat extends Device {
             try {
                 setTemperature(temp);
             } catch (InvalidValueException e) {
-                System.out.println("Error: " + e.getMessage());
+                throw new RuntimeException(e.getMessage(), e);
             }
         } else if (command.equals("TURN_ON")) {
             turnOn();

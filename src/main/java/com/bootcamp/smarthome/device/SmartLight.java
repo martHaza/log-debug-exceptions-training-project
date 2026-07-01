@@ -46,7 +46,7 @@ public class SmartLight extends Device {
             try {
                 setBrightness(level);
             } catch (InvalidValueException e) {
-                System.out.println("Error: " + e.getMessage());
+                throw new RuntimeException(e.getMessage(), e);
             }
         } else if (command.equals("TURN_ON")) {
             turnOn();

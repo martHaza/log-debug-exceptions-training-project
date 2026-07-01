@@ -1,2 +1,104 @@
 2026-07-01 12:33:34 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
 2026-07-01 12:33:34 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:12:14 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:13:01 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:13:01 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:13:11 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:13:11 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:13:24 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:13:24 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:13:27 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:13:37 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:14:00 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:14:00 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:14:13 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:14:53 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LOCK_02'
+2026-07-01 13:14:53 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:16:54 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:18:10 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:18:10 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:18:10 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:18:10 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:18:10 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:18:10 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:18:10 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:18:10 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:18:10 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:18:10 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:18:10 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:18:10 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LOCK_02'
+2026-07-01 13:18:10 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:18:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:18:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:18:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:18:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:18:15 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:18:15 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:18:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LOCK_02'
+2026-07-01 13:18:15 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:25:04 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:25:04 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:25:04 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:25:04 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:25:04 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:25:04 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:25:04 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LOCK_02': PIN cannot be null
+2026-07-01 13:25:04 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:25:04 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'SENSOR_99': Device not found: SENSOR_99
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:27:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:27:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:27:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:27:15 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:27:15 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:27:15 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:27:15 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LOCK_02': PIN cannot be null
+2026-07-01 13:27:15 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:27:15 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'SENSOR_99': Device not found: SENSOR_99
+2026-07-01 13:28:50 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:28:50 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:28:56 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:28:56 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:29:06 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:29:06 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:37:38 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:37:38 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:37:38 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:37:38 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:37:38 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:37:38 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:37:38 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LOCK_02': PIN cannot be null
+2026-07-01 13:37:38 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:37:38 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'SENSOR_99': Device not found: SENSOR_99
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 TURN_ON
+2026-07-01 13:37:50 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_02': LIGHT_02 TURN_ON
+2026-07-01 13:37:50 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_02'
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'THERMO_01': THERMO_01 SET_TEMP 22.5
+2026-07-01 13:37:50 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'THERMO_01'
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_01': LIGHT_01 SET_BRIGHTNESS 80
+2026-07-01 13:37:50 INFO  c.b.s.controller.HomeController - Command executed successfully for device 'LIGHT_01'
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'LIGHT_03': LIGHT_03 TURN_ON
+2026-07-01 13:37:50 WARN  c.b.s.controller.HomeController - Device 'LIGHT_03' is offline — command skipped.
+2026-07-01 13:37:50 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LIGHT_03': Device 'LIGHT_03' is offline.
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'LOCK_02': LOCK_02 UNLOCK
+2026-07-01 13:37:50 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'LOCK_02': PIN cannot be null
+2026-07-01 13:37:50 DEBUG c.b.s.controller.HomeController - Command received for device 'SENSOR_99': SENSOR_99 TURN_ON
+2026-07-01 13:37:50 ERROR c.b.s.controller.HomeController - Exception caught while processing command for device 'SENSOR_99': Device not found: SENSOR_99

@@ -56,7 +56,7 @@ public class SmartLock extends Device {
             try {
                 validatePin(pin);
             } catch (InvalidCommandException e) {
-                System.out.println("Error: " + e.getMessage());
+                throw new RuntimeException(e.getMessage(), e);
             }
         } else if (command.equals("LOCK")) {
             lock();

@@ -8,6 +8,7 @@ import com.bootcamp.smarthome.device.SmartThermostat;
 import com.bootcamp.smarthome.exception.HomeAutomationException;
 import com.bootcamp.smarthome.exception.InvalidCommandException;
 import com.bootcamp.smarthome.exception.InvalidValueException;
+import com.bootcamp.smarthome.exception.DeviceNotFoundException;
 
 /**
  * Entry point for the Smart Home Controller demo.
@@ -99,6 +100,8 @@ public class Main {
         System.out.println("\n=== Scenario 7: Find non-existent device ===");
         try {
             controller.sendCommand("SENSOR_99 TURN_ON");
+        } catch (DeviceNotFoundException e) {
+            System.out.println("Error: " + e.getMessage());
         } catch (HomeAutomationException e) {
             System.out.println("Error: " + e.getMessage());
         }
